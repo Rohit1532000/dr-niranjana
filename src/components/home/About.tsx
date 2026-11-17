@@ -1,7 +1,6 @@
 import { Award, Building2, GraduationCap, Languages } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
-
-const dr2 = new URL("@/assets/dr2.png", import.meta.url).href;
+import dr2 from "@/assets/dr2.png";
 
 const highlights = [
   {
