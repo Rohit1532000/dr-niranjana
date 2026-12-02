@@ -46,7 +46,7 @@ export function Paediatric({ variant = "dark" }: { variant?: "dark" | "light" })
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
+        <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           {/* Intro */}
           <div>
             <div
@@ -77,58 +77,14 @@ export function Paediatric({ variant = "dark" }: { variant?: "dark" | "light" })
                 light ? "text-muted-foreground" : "text-primary-foreground/75"
               }`}
             >
-              Children's brains and spines need a different kind of surgical
-              judgement. Dr. Niranjana completed advanced sub-specialty training
-              in paediatric and skull base surgery (2022–2023) and has managed
-              and performed more than{" "}
-              <span
-                className={`font-semibold ${light ? "text-teal" : "text-teal-bright"}`}
-              >
-                150 paediatric neurosurgical cases
-              </span>{" "}
-              at Brains Superspeciality Hospital, Bangalore, under Dr. N. K.
-              Venkataramana.
+              Children's brains and spines require a specialised surgical
+              judgement. Having completed advanced sub-specialty training in
+              paediatric and skull base surgery under Dr. N. K. Venkataramana at
+              Brains Superspeciality Hospital, Bangalore, Dr. Niranjana combines
+              meticulous microsurgical care with compassionate, family-centred
+              counselling—guiding parents through every step of their child's
+              treatment and recovery.
             </p>
-            <p
-              className={`mt-4 leading-relaxed ${
-                light ? "text-muted-foreground" : "text-primary-foreground/75"
-              }`}
-            >
-              Her approach combines meticulous microsurgical technique with
-              family-centred counselling — ensuring parents understand every
-              step of their child's treatment and recovery.
-            </p>
-
-            <div className="mt-8 grid grid-cols-2 gap-4">
-              {[
-                { value: "150+", label: "Paediatric Cases" },
-                { value: "2022–23", label: "Sub-specialty Training" },
-              ].map((s) => (
-                <div
-                  key={s.label}
-                  className={`rounded-2xl border p-5 ${
-                    light
-                      ? "border-border bg-card"
-                      : "border-primary-foreground/10 bg-primary-foreground/5"
-                  }`}
-                >
-                  <p
-                    className={`font-display text-3xl font-semibold ${
-                      light ? "text-teal" : "text-teal-bright"
-                    }`}
-                  >
-                    {s.value}
-                  </p>
-                  <p
-                    className={`mt-1 text-xs font-semibold tracking-widest uppercase ${
-                      light ? "text-muted-foreground" : "text-primary-foreground/60"
-                    }`}
-                  >
-                    {s.label}
-                  </p>
-                </div>
-              ))}
-            </div>
           </div>
 
           {/* Conditions grid */}

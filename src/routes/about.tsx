@@ -3,6 +3,7 @@ import { PageShell } from "@/components/PageShell";
 import { About } from "@/components/home/About";
 import { Credentials } from "@/components/home/Credentials";
 import { Testimonials } from "@/components/home/Testimonials";
+import drNiranjana from "@/assets/drniranjana.jpeg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -34,10 +35,10 @@ function AboutPage() {
     <PageShell
       eyebrow="About the Doctor"
       title="Dr. Niranjana Rajagopal — Senior Consultant Neurosurgeon"
-      subtitle="President's Gold Medalist (NBE) with over 15 years in neurosurgery, 3,000+ brain and spine surgeries, and advanced international training in microvascular, skull base and endoscopic spine surgery."
+      subtitle="President's Gold Medalist (NBE) with over 15 years in neurosurgery, 5,000+ brain and spine surgeries, and advanced international training in microvascular, skull base and endoscopic spine surgery."
       crumbs={[{ label: "About" }]}
     >
-      <About />
+      <About imageSrc={drNiranjana} />
       <Credentials />
       <Testimonials />
     </PageShell>

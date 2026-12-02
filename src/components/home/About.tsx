@@ -16,7 +16,7 @@ const highlights = [
   {
     icon: GraduationCap,
     title: "Extensive Clinical Volume",
-    text: "Contributed to 3,000+ complex neurosurgical, skull base, and paediatric cases.",
+    text: "Contributed to 5,000+ complex neurosurgical, skull base, and paediatric cases.",
   },
   {
     icon: Languages,
@@ -25,7 +25,11 @@ const highlights = [
   },
 ];
 
-export function About() {
+type AboutProps = {
+  imageSrc?: string;
+};
+
+export function About({ imageSrc = dr2 }: AboutProps) {
   return (
     <section id="about" className="bg-background py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -43,7 +47,7 @@ export function About() {
 
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] shadow-xl shadow-navy/10">
               <img
-                src={dr2}
+                src={imageSrc}
                 alt="Dr. Niranjana Rajagopal in surgical scrubs at the hospital"
                 className="h-full w-full object-cover object-top"
                 loading="lazy"
@@ -52,7 +56,7 @@ export function About() {
 
             <div className="absolute -bottom-6 left-1/2 w-[85%] -translate-x-1/2 rounded-xl bg-navy-deep py-3.5 px-4 text-center shadow-lg">
               <p className="font-display text-2xl font-bold text-teal-bright">
-                3,000+
+                5,000+
               </p>
               <p className="text-xs font-semibold tracking-wider text-primary-foreground/80 uppercase">
                 Neurosurgical Cases

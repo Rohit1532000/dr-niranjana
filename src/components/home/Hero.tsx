@@ -3,7 +3,7 @@ import { Reveal } from "@/components/Reveal";
 import dr1 from "@/assets/dr1.png";
 
 const stats = [
-  { value: "3000+", label: "Successful Surgeries" },
+  { value: "5000+", label: "Successful Surgeries" },
   { value: "15+", label: "Years of Experience" },
   { value: "Gold", label: "President's NBE Medal" },
   { value: "22+", label: "Research Publications" },
