@@ -43,7 +43,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 max-w-xl text-sm leading-relaxed text-primary-foreground/75 sm:text-base lg:text-lg">
-            15+ years of neurosurgical excellence with 3,000+ successful brain
+            15+ years of neurosurgical excellence with 5,000+ successful brain
             &amp; spine surgeries. President's Gold Medalist (NBE),
             fellowship-trained in Japan, and internationally recognised for
             microsurgical, skull base, paediatric and spine surgery.
