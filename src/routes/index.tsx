@@ -5,6 +5,7 @@ import { About } from "@/components/home/About";
 import { Services } from "@/components/home/Services";
 import { Paediatric } from "@/components/home/Paediatric";
 import { Credentials } from "@/components/home/Credentials";
+import { AwardCeremony } from "@/components/home/AwardCeremony";
 import { Testimonials } from "@/components/home/Testimonials";
 import { Faq } from "@/components/home/Faq";
 import { Contact } from "@/components/home/Contact";
@@ -75,6 +76,7 @@ function Index() {
         <Services />
         <Paediatric />
         <Credentials />
+        <AwardCeremony />
         <Testimonials />
         <Faq />
         <Contact />
